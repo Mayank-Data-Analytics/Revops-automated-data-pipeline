@@ -1,0 +1,10 @@
+# Ignore data files and local databases
+*.csv
+*.xlsx
+*.db
+*.sqlite3
+
+# Ignore Python virtual environments and caches
+.venv/
+__pycache__/
+*.ipynb_checkpoints/
